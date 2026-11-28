@@ -261,132 +261,132 @@
   },
   {
     "mes": "2026-11",
-    "capturadoEm": "2026-11-27T13:41:55.965Z",
+    "capturadoEm": "2026-11-28T12:52:12.194Z",
     "idade": [
       {
         "chave": "13-17",
-        "valor": 6150
+        "valor": 6151
       },
       {
         "chave": "18-24",
-        "valor": 28620
+        "valor": 28646
       },
       {
         "chave": "25-34",
-        "valor": 115565
+        "valor": 115662
       },
       {
         "chave": "35-44",
-        "valor": 223942
+        "valor": 224131
       },
       {
         "chave": "45-54",
-        "valor": 319888
+        "valor": 320241
       },
       {
         "chave": "55-64",
-        "valor": 220941
+        "valor": 221220
       },
       {
         "chave": "65+",
-        "valor": 118220
+        "valor": 118358
       }
     ],
     "genero": [
       {
         "chave": "Feminino",
-        "valor": 529036
+        "valor": 529546
       },
       {
         "chave": "Masculino",
-        "valor": 395802
+        "valor": 396260
       },
       {
         "chave": "Não informado",
-        "valor": 108488
+        "valor": 108603
       }
     ],
     "cidade": [
       {
         "chave": "São Paulo",
         "uf": "São Paulo",
-        "valor": 219401
+        "valor": 219647
       },
       {
         "chave": "Rio de Janeiro",
         "uf": "Rio de Janeiro",
-        "valor": 33289
+        "valor": 33323
       },
       {
         "chave": "Guarulhos",
         "uf": "São Paulo",
-        "valor": 17485
+        "valor": 17501
       },
       {
         "chave": "Santo André",
         "uf": "São Paulo",
-        "valor": 13524
+        "valor": 13538
       },
       {
         "chave": "Belo Horizonte, Minas Gerais",
         "uf": null,
-        "valor": 12233
+        "valor": 12246
       },
       {
         "chave": "Osasco",
         "uf": "São Paulo",
-        "valor": 12090
+        "valor": 12089
       },
       {
         "chave": "São Bernardo do Campo",
         "uf": "São Paulo",
-        "valor": 11633
+        "valor": 11646
       },
       {
         "chave": "Fortaleza, Ceará",
         "uf": null,
-        "valor": 10976
+        "valor": 11010
       }
     ],
     "pais": [
       {
         "chave": "BR",
-        "valor": 863081
+        "valor": 863974
       },
       {
         "chave": "US",
-        "valor": 28867
+        "valor": 28909
       },
       {
         "chave": "PT",
-        "valor": 12845
+        "valor": 12872
       },
       {
         "chave": "AR",
-        "valor": 12404
+        "valor": 12409
       },
       {
         "chave": "IT",
-        "valor": 9548
+        "valor": 9567
       },
       {
         "chave": "CL",
-        "valor": 8343
+        "valor": 8347
       },
       {
         "chave": "VE",
-        "valor": 7971
+        "valor": 7974
       },
       {
         "chave": "ES",
-        "valor": 7855
+        "valor": 7863
       }
     ],
     "totais": {
-      "idade": 1033326,
-      "genero": 1033326,
-      "cidade": 503842,
-      "pais": 1018009
+      "idade": 1034409,
+      "genero": 1034409,
+      "cidade": 504441,
+      "pais": 1019080
     }
   }
 ]
