@@ -388,5 +388,135 @@
       "cidade": 504976,
       "pais": 1022624
     }
+  },
+  {
+    "mes": "2026-12",
+    "capturadoEm": "2026-12-03T03:37:29.705Z",
+    "idade": [
+      {
+        "chave": "13-17",
+        "valor": 6163
+      },
+      {
+        "chave": "18-24",
+        "valor": 28788
+      },
+      {
+        "chave": "25-34",
+        "valor": 116176
+      },
+      {
+        "chave": "35-44",
+        "valor": 225096
+      },
+      {
+        "chave": "45-54",
+        "valor": 321716
+      },
+      {
+        "chave": "55-64",
+        "valor": 222605
+      },
+      {
+        "chave": "65+",
+        "valor": 119256
+      }
+    ],
+    "genero": [
+      {
+        "chave": "Feminino",
+        "valor": 532116
+      },
+      {
+        "chave": "Masculino",
+        "valor": 398432
+      },
+      {
+        "chave": "Não informado",
+        "valor": 109252
+      }
+    ],
+    "cidade": [
+      {
+        "chave": "São Paulo",
+        "uf": "São Paulo",
+        "valor": 219055
+      },
+      {
+        "chave": "Rio de Janeiro",
+        "uf": "Rio de Janeiro",
+        "valor": 33339
+      },
+      {
+        "chave": "Guarulhos",
+        "uf": "São Paulo",
+        "valor": 17517
+      },
+      {
+        "chave": "Santo André",
+        "uf": "São Paulo",
+        "valor": 13619
+      },
+      {
+        "chave": "Belo Horizonte, Minas Gerais",
+        "uf": null,
+        "valor": 12338
+      },
+      {
+        "chave": "Osasco",
+        "uf": "São Paulo",
+        "valor": 12149
+      },
+      {
+        "chave": "São Bernardo do Campo",
+        "uf": "São Paulo",
+        "valor": 11663
+      },
+      {
+        "chave": "Fortaleza, Ceará",
+        "uf": null,
+        "valor": 11028
+      }
+    ],
+    "pais": [
+      {
+        "chave": "BR",
+        "valor": 868259
+      },
+      {
+        "chave": "US",
+        "valor": 29180
+      },
+      {
+        "chave": "PT",
+        "valor": 12958
+      },
+      {
+        "chave": "AR",
+        "valor": 12452
+      },
+      {
+        "chave": "IT",
+        "valor": 9625
+      },
+      {
+        "chave": "CL",
+        "valor": 8392
+      },
+      {
+        "chave": "VE",
+        "valor": 7997
+      },
+      {
+        "chave": "ES",
+        "valor": 7891
+      }
+    ],
+    "totais": {
+      "idade": 1039800,
+      "genero": 1039800,
+      "cidade": 505123,
+      "pais": 1024372
+    }
   }
 ]
