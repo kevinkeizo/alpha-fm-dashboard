@@ -712,7 +712,7 @@
     "replies": 9,
     "interactions": 103,
     "navigation": 3439,
-    "atualizado": "2026-12-03T03:10:31.967Z"
+    "atualizado": "2026-12-04T04:50:08.978Z"
   },
   "2026-11-24": {
     "date": "2026-11-24",
@@ -723,7 +723,7 @@
     "replies": 59,
     "interactions": 1553,
     "navigation": 44078,
-    "atualizado": "2026-12-03T03:10:31.967Z"
+    "atualizado": "2026-12-04T04:50:08.978Z"
   },
   "2026-11-25": {
     "date": "2026-11-25",
@@ -734,7 +734,7 @@
     "replies": 583,
     "interactions": 1158,
     "navigation": 35932,
-    "atualizado": "2026-12-03T03:10:31.967Z"
+    "atualizado": "2026-12-04T04:50:08.978Z"
   },
   "2026-11-26": {
     "date": "2026-11-26",
@@ -745,7 +745,7 @@
     "replies": 11,
     "interactions": 15,
     "navigation": 4975,
-    "atualizado": "2026-12-03T03:10:31.967Z"
+    "atualizado": "2026-12-04T04:50:08.978Z"
   },
   "2026-11-27": {
     "date": "2026-11-27",
@@ -756,7 +756,7 @@
     "replies": 4,
     "interactions": 46,
     "navigation": 2389,
-    "atualizado": "2026-12-03T03:10:31.967Z"
+    "atualizado": "2026-12-04T04:50:08.978Z"
   },
   "2026-11-28": {
     "date": "2026-11-28",
@@ -767,7 +767,7 @@
     "replies": 5,
     "interactions": 82,
     "navigation": 4827,
-    "atualizado": "2026-12-03T03:10:31.967Z"
+    "atualizado": "2026-12-04T04:50:08.978Z"
   },
   "2026-11-30": {
     "date": "2026-11-30",
@@ -778,7 +778,7 @@
     "replies": 20,
     "interactions": 298,
     "navigation": 13859,
-    "atualizado": "2026-12-03T03:10:31.967Z"
+    "atualizado": "2026-12-04T04:50:08.978Z"
   },
   "2026-12-01": {
     "date": "2026-12-01",
@@ -789,6 +789,17 @@
     "replies": 35,
     "interactions": 57,
     "navigation": 11610,
-    "atualizado": "2026-12-03T03:10:31.967Z"
+    "atualizado": "2026-12-04T04:50:08.978Z"
+  },
+  "2026-12-03": {
+    "date": "2026-12-03",
+    "qtd": 13,
+    "views": 15909,
+    "alcanceMaximo": 1977,
+    "alcanceMedio": 1026,
+    "replies": 34,
+    "interactions": 403,
+    "navigation": 14488,
+    "atualizado": "2026-12-04T04:50:08.978Z"
   }
 }
