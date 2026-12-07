@@ -734,7 +734,7 @@
     "replies": 583,
     "interactions": 1158,
     "navigation": 35932,
-    "atualizado": "2026-12-07T08:59:02.443Z"
+    "atualizado": "2026-12-07T23:19:12.473Z"
   },
   "2026-11-26": {
     "date": "2026-11-26",
@@ -745,7 +745,7 @@
     "replies": 11,
     "interactions": 15,
     "navigation": 4975,
-    "atualizado": "2026-12-07T08:59:02.443Z"
+    "atualizado": "2026-12-07T23:19:12.473Z"
   },
   "2026-11-27": {
     "date": "2026-11-27",
@@ -756,7 +756,7 @@
     "replies": 4,
     "interactions": 46,
     "navigation": 2389,
-    "atualizado": "2026-12-07T08:59:02.443Z"
+    "atualizado": "2026-12-07T23:19:12.473Z"
   },
   "2026-11-28": {
     "date": "2026-11-28",
@@ -767,7 +767,7 @@
     "replies": 5,
     "interactions": 82,
     "navigation": 4827,
-    "atualizado": "2026-12-07T08:59:02.443Z"
+    "atualizado": "2026-12-07T23:19:12.473Z"
   },
   "2026-11-30": {
     "date": "2026-11-30",
@@ -778,7 +778,7 @@
     "replies": 20,
     "interactions": 298,
     "navigation": 13859,
-    "atualizado": "2026-12-07T08:59:02.443Z"
+    "atualizado": "2026-12-07T23:19:12.473Z"
   },
   "2026-12-01": {
     "date": "2026-12-01",
@@ -789,7 +789,7 @@
     "replies": 35,
     "interactions": 57,
     "navigation": 11610,
-    "atualizado": "2026-12-07T08:59:02.443Z"
+    "atualizado": "2026-12-07T23:19:12.473Z"
   },
   "2026-12-03": {
     "date": "2026-12-03",
@@ -800,7 +800,7 @@
     "replies": 44,
     "interactions": 603,
     "navigation": 20501,
-    "atualizado": "2026-12-07T08:59:02.443Z"
+    "atualizado": "2026-12-07T23:19:12.473Z"
   },
   "2026-12-04": {
     "date": "2026-12-04",
@@ -811,7 +811,7 @@
     "replies": 113,
     "interactions": 716,
     "navigation": 25798,
-    "atualizado": "2026-12-07T08:59:02.443Z"
+    "atualizado": "2026-12-07T23:19:12.473Z"
   },
   "2026-12-05": {
     "date": "2026-12-05",
@@ -822,17 +822,28 @@
     "replies": 15,
     "interactions": 357,
     "navigation": 12949,
-    "atualizado": "2026-12-07T08:59:02.443Z"
+    "atualizado": "2026-12-07T23:19:12.473Z"
   },
   "2026-12-06": {
     "date": "2026-12-06",
     "qtd": 32,
-    "views": 42266,
+    "views": 45210,
     "alcanceMaximo": 1641,
-    "alcanceMedio": 1217,
-    "replies": 13,
-    "interactions": 943,
-    "navigation": 39800,
-    "atualizado": "2026-12-07T08:59:02.443Z"
+    "alcanceMedio": 1302,
+    "replies": 17,
+    "interactions": 988,
+    "navigation": 42542,
+    "atualizado": "2026-12-07T23:19:12.473Z"
+  },
+  "2026-12-07": {
+    "date": "2026-12-07",
+    "qtd": 1,
+    "views": 495,
+    "alcanceMaximo": 435,
+    "alcanceMedio": 435,
+    "replies": 1,
+    "interactions": 10,
+    "navigation": 436,
+    "atualizado": "2026-12-07T23:19:12.473Z"
   }
 }

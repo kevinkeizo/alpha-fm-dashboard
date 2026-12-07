@@ -1140,12 +1140,12 @@
     "timestamp": "2026-12-06T23:50:16+0000",
     "permalink": "https://www.instagram.com/stories/radioalphafm/4046505080298714931",
     "media_type": "VIDEO",
-    "views": 657,
-    "reach": 607,
-    "replies": 0,
-    "navigation": 630,
-    "interactions": 10,
-    "shares": 0
+    "views": 1353,
+    "reach": 1249,
+    "replies": 1,
+    "navigation": 1282,
+    "interactions": 21,
+    "shares": 1
   },
   "18105659951551827": {
     "id": "18105659951551827",
@@ -1154,11 +1154,11 @@
     "timestamp": "2026-12-06T23:41:51+0000",
     "permalink": "https://www.instagram.com/stories/radioalphafm/4046500842080496175",
     "media_type": "VIDEO",
-    "views": 668,
-    "reach": 634,
-    "replies": 0,
-    "navigation": 645,
-    "interactions": 10,
+    "views": 1365,
+    "reach": 1284,
+    "replies": 1,
+    "navigation": 1306,
+    "interactions": 18,
     "shares": 0
   },
   "18085750010426136": {
@@ -1168,11 +1168,11 @@
     "timestamp": "2026-12-06T23:41:44+0000",
     "permalink": "https://www.instagram.com/stories/radioalphafm/4046500785029392622",
     "media_type": "VIDEO",
-    "views": 679,
-    "reach": 637,
-    "replies": 1,
-    "navigation": 639,
-    "interactions": 10,
+    "views": 1401,
+    "reach": 1309,
+    "replies": 2,
+    "navigation": 1305,
+    "interactions": 21,
     "shares": 0
   },
   "18123166331000369": {
@@ -1182,11 +1182,11 @@
     "timestamp": "2026-12-06T23:41:39+0000",
     "permalink": "https://www.instagram.com/stories/radioalphafm/4046500743690512559",
     "media_type": "VIDEO",
-    "views": 708,
-    "reach": 660,
-    "replies": 0,
-    "navigation": 674,
-    "interactions": 10,
+    "views": 1537,
+    "reach": 1415,
+    "replies": 1,
+    "navigation": 1437,
+    "interactions": 25,
     "shares": 0
   },
   "18107212169371435": {
@@ -1299,6 +1299,20 @@
     "replies": 1,
     "navigation": 1148,
     "interactions": 15,
+    "shares": 0
+  },
+  "17969115033231019": {
+    "id": "17969115033231019",
+    "date": "2026-12-07",
+    "hora": "16:31",
+    "timestamp": "2026-12-07T19:31:20+0000",
+    "permalink": "https://www.instagram.com/stories/radioalphafm/4047099541699863780",
+    "media_type": "VIDEO",
+    "views": 495,
+    "reach": 435,
+    "replies": 1,
+    "navigation": 436,
+    "interactions": 10,
     "shares": 0
   }
 }
