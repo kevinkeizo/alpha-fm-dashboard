@@ -6,6 +6,15 @@ on:
     # no agendador do GitHub e é onde os atrasos ficam piores.
     # 03:17 UTC = 00:17 em Brasília, logo depois da virada do dia.
     - cron: '17 */3 * * *'
+
+    # Cerco da meia-noite. Uma âncora a menos de 90 min da virada faz o dia
+    # fechar como MEDIDO; passou disso, vira interpolação. A execução das
+    # 03:17 UTC é exatamente a que serve pra isso, e era justamente a que o
+    # GitHub mais descartava — em 13 dias ela acertou a janela uma vez só, e
+    # o painel passou a estimar quase todo dia. Cinco tentativas em volta de
+    # 03:00 UTC: basta UMA passar pro dia ser medido de verdade.
+    - cron: '50 2 * * *'
+    - cron: '5,20,35,50 3 * * *'
   workflow_dispatch: {}
 
 permissions:

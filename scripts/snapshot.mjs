@@ -205,6 +205,34 @@ function fimDoDiaMs(dateKey){
   return new Date(dateKey + 'T00:00:00-03:00').getTime() + 86400000;
 }
 
+// Um dia em que o snapshot não rodou NENHUMA vez não deixa linha no
+// histórico, e o backfill só conserta linha que já existe — o dia sumia pra
+// sempre. Aconteceu em 01/12/2026: o GitHub descartou a execução do dia 02 e
+// o dia 01 ficou fora da série. Aqui as datas que faltam na janela são
+// recriadas em branco, pra preencherLacunas estimar os seguidores e o
+// backfill buscar alcance, visualizações e interações.
+export function criarDiasFaltantes(history, ateKey, dias){
+  if(!history.length) return [];
+  const existentes = new Set(history.map(h => h.date));
+  const dia = 86400000;
+  const fim = Date.parse(ateKey + 'T12:00:00Z');
+  const primeiro = Date.parse(history[0].date + 'T12:00:00Z');
+  const ini = Math.max(fim - (dias - 1) * dia, primeiro);
+
+  const criados = [];
+  for(let t = ini; t <= fim; t += dia){
+    const key = new Date(t).toISOString().slice(0, 10);
+    if(existentes.has(key)) continue;
+    history.push({
+      date: key, followers: null, reach: null, views: null,
+      reelViews: null, reels: 0, posts: 0, interactions: null, engagementRate: null
+    });
+    criados.push(key);
+  }
+  if(criados.length) history.sort((a, b) => a.date.localeCompare(b.date));
+  return criados;
+}
+
 function preencherLacunas(history, extras){
   // Âncoras: (instante, valor) de tudo que foi realmente medido
   const ancoras = (extras || []).map(a => ({ t: Date.parse(a.t), v: a.v }));
@@ -431,6 +459,9 @@ async function main(){
 
   history.sort((a, b) => a.date.localeCompare(b.date));
 
+  const criados = criarDiasFaltantes(history, todayKey, BACKFILL_DAYS);
+  if(criados.length) console.log('Dias ausentes recriados:', criados.join(', '));
+
   const lacunas = preencherLacunas(history, ancoras);
   if(lacunas) console.log('Lacunas de seguidores preenchidas:', lacunas);
 
@@ -461,6 +492,24 @@ async function main(){
     }
   }
   if(corrigidos) console.log('Backfill ajustou', corrigidos, 'dia(s).');
+
+  // O backfill só traz métricas de janela. Pros dias recriados falta ainda a
+  // contagem de publicações, que vem da lista de mídia — e sem ela o dia
+  // apareceria com zero posts, que é falso, não ausente.
+  for(const key of criados){
+    const h = history.find(x => x.date === key);
+    if(!h) continue;
+    try{
+      const s = Math.floor(new Date(key + 'T00:00:00-03:00').getTime() / 1000);
+      const doDia = (await fetchMediaDoDia(s))
+        .filter(m => brazilDateKey(new Date(m.timestamp)) === key);
+      h.posts = doDia.length;
+      h.reels = doDia.filter(m => m.media_product_type === 'REELS' || m.media_type === 'VIDEO').length;
+      console.log('  ' + key + ': ' + h.posts + ' publicações recuperadas');
+    }catch(e){
+      console.warn('  não deu pra contar publicações de ' + key + ':', e.message);
+    }
+  }
 
   if(history.length > HISTORY_LIMIT) history = history.slice(-HISTORY_LIMIT);
   await fs.writeFile(path, JSON.stringify(history, null, 2) + '\n');

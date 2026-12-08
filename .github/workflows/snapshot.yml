@@ -4,7 +4,15 @@ on:
   schedule:
     # 04:00 UTC = 01:00 em Brasília. O script grava o dia ANTERIOR, já fechado,
     # então o atraso comum do agendador do GitHub não joga a captura no dia errado.
+    #
+    # Três tentativas, não uma. O agendador do GitHub descarta boa parte das
+    # execuções, e com uma só chance por dia um descarte apagava o dia inteiro:
+    # em 02/12/2026 nenhuma execução rodou e o dia 01 ficou fora da série.
+    # Rodar de novo é inofensivo — o script fecha sempre o mesmo dia anterior e
+    # substitui a linha, sem duplicar nem rebaixar um valor já medido.
     - cron: '0 4 * * *'
+    - cron: '30 7 * * *'
+    - cron: '30 11 * * *'
   workflow_dispatch: {}
 
 permissions:
