@@ -1323,7 +1323,7 @@
       "quando": "2026-11-12T12:28:17.101Z"
     },
     "reach": 505212,
-    "views": 1117799,
+    "views": 1117800,
     "reelViews": 305721,
     "reels": 15,
     "posts": 33,
@@ -1440,8 +1440,8 @@
     "reelViews": 768194,
     "reels": 10,
     "posts": 32,
-    "interactions": 164635,
-    "engagementRate": 12.826186033647947
+    "interactions": 164634,
+    "engagementRate": 12.826108126847851
   },
   {
     "date": "2026-11-20",
@@ -1643,12 +1643,12 @@
       "quando": "2026-12-05T13:09:57.854Z"
     },
     "reach": 4211024,
-    "views": 6643349,
+    "views": 6643366,
     "reelViews": 5991101,
     "reels": 29,
     "posts": 50,
-    "interactions": 320684,
-    "engagementRate": 7.615344866236811,
+    "interactions": 320682,
+    "engagementRate": 7.615297371850647,
     "followersEstimado": true
   },
   {
@@ -1659,7 +1659,7 @@
       "quando": "2026-12-06T13:09:43.074Z"
     },
     "reach": 2875578,
-    "views": 5140061,
+    "views": 5140103,
     "reelViews": 3313849,
     "reels": 53,
     "posts": 59,
@@ -1675,12 +1675,12 @@
       "quando": "2026-12-07T14:58:29.403Z"
     },
     "reach": 3087200,
-    "views": 5658052,
+    "views": 5658063,
     "reelViews": 1980223,
     "reels": 41,
     "posts": 49,
-    "interactions": 466628,
-    "engagementRate": 15.114926146670122,
+    "interactions": 466626,
+    "engagementRate": 15.114861363047421,
     "followersEstimado": true
   },
   {
@@ -1688,7 +1688,7 @@
     "followers": 1059077,
     "followersRef": null,
     "reach": 1580538,
-    "views": 3015003,
+    "views": 3015009,
     "reelViews": 982901,
     "reels": 17,
     "posts": 34,
@@ -1703,28 +1703,28 @@
       "quando": "2026-12-10T01:38:56.151Z"
     },
     "reach": 1339327,
-    "views": 2390926,
+    "views": 2390937,
     "reelViews": 644593,
     "reels": 18,
     "posts": 31,
-    "interactions": 202154,
-    "engagementRate": 15.093700044873284,
+    "interactions": 202151,
+    "engagementRate": 15.093476051778243,
     "followersEstimado": true
   },
   {
     "date": "2026-12-09",
     "followers": 1061874,
     "followersRef": {
-      "valor": 1062666,
-      "quando": "2026-12-10T19:27:34.130Z"
+      "valor": 1063307,
+      "quando": "2026-12-11T00:32:31.947Z"
     },
     "reach": 1082839,
-    "views": 2072136,
-    "reelViews": 482532,
+    "views": 2072223,
+    "reelViews": 509807,
     "reels": 20,
     "posts": 40,
-    "interactions": 175921,
-    "engagementRate": 16.246274838641757,
+    "interactions": 175918,
+    "engagementRate": 16.245997789145015,
     "followersEstimado": true
   }
 ]
