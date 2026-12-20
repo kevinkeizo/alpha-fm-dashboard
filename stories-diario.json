@@ -855,7 +855,7 @@
     "replies": 25,
     "interactions": 336,
     "navigation": 10317,
-    "atualizado": "2026-12-20T00:03:05.387Z"
+    "atualizado": "2026-12-20T05:40:56.960Z"
   },
   "2026-12-09": {
     "date": "2026-12-09",
@@ -866,7 +866,7 @@
     "replies": 40,
     "interactions": 339,
     "navigation": 11652,
-    "atualizado": "2026-12-20T00:03:05.387Z"
+    "atualizado": "2026-12-20T05:40:56.960Z"
   },
   "2026-12-10": {
     "date": "2026-12-10",
@@ -877,7 +877,7 @@
     "replies": 19,
     "interactions": 97,
     "navigation": 3034,
-    "atualizado": "2026-12-20T00:03:05.387Z"
+    "atualizado": "2026-12-20T05:40:56.960Z"
   },
   "2026-12-11": {
     "date": "2026-12-11",
@@ -888,7 +888,7 @@
     "replies": 19,
     "interactions": 20,
     "navigation": 5180,
-    "atualizado": "2026-12-20T00:03:05.387Z"
+    "atualizado": "2026-12-20T05:40:56.960Z"
   },
   "2026-12-12": {
     "date": "2026-12-12",
@@ -899,7 +899,7 @@
     "replies": 8,
     "interactions": 125,
     "navigation": 6336,
-    "atualizado": "2026-12-20T00:03:05.387Z"
+    "atualizado": "2026-12-20T05:40:56.960Z"
   },
   "2026-12-15": {
     "date": "2026-12-15",
@@ -910,7 +910,7 @@
     "replies": 7,
     "interactions": 73,
     "navigation": 7143,
-    "atualizado": "2026-12-20T00:03:05.387Z"
+    "atualizado": "2026-12-20T05:40:56.960Z"
   },
   "2026-12-16": {
     "date": "2026-12-16",
@@ -921,7 +921,7 @@
     "replies": 10,
     "interactions": 111,
     "navigation": 3988,
-    "atualizado": "2026-12-20T00:03:05.387Z"
+    "atualizado": "2026-12-20T05:40:56.960Z"
   },
   "2026-12-17": {
     "date": "2026-12-17",
@@ -932,17 +932,17 @@
     "replies": 2,
     "interactions": 29,
     "navigation": 1988,
-    "atualizado": "2026-12-20T00:03:05.387Z"
+    "atualizado": "2026-12-20T05:40:56.960Z"
   },
   "2026-12-19": {
     "date": "2026-12-19",
-    "qtd": 7,
-    "views": 2258,
-    "alcanceMaximo": 1277,
-    "alcanceMedio": 352,
-    "replies": 7,
-    "interactions": 55,
-    "navigation": 1397,
-    "atualizado": "2026-12-20T00:03:05.387Z"
+    "qtd": 15,
+    "views": 25686,
+    "alcanceMaximo": 3324,
+    "alcanceMedio": 1432,
+    "replies": 53,
+    "interactions": 886,
+    "navigation": 23507,
+    "atualizado": "2026-12-20T05:40:56.960Z"
   }
 }
