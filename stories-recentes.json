@@ -530,5 +530,47 @@
     "navigation": 1823,
     "interactions": 21,
     "shares": 0
+  },
+  "17970482577079182": {
+    "id": "17970482577079182",
+    "date": "2026-12-21",
+    "hora": "18:35",
+    "timestamp": "2026-12-21T21:35:35+0000",
+    "permalink": "https://www.instagram.com/stories/radioalphafm/4057308934431108849",
+    "media_type": "VIDEO",
+    "views": 982,
+    "reach": 813,
+    "replies": 0,
+    "navigation": 732,
+    "interactions": 1,
+    "shares": 1
+  },
+  "18110600243240334": {
+    "id": "18110600243240334",
+    "date": "2026-12-21",
+    "hora": "17:31",
+    "timestamp": "2026-12-21T20:31:27+0000",
+    "permalink": "https://www.instagram.com/stories/radioalphafm/4057276653943426677",
+    "media_type": "VIDEO",
+    "views": 1061,
+    "reach": 918,
+    "replies": 0,
+    "navigation": 967,
+    "interactions": 0,
+    "shares": 0
+  },
+  "18215357068318200": {
+    "id": "18215357068318200",
+    "date": "2026-12-21",
+    "hora": "17:30",
+    "timestamp": "2026-12-21T20:30:14+0000",
+    "permalink": "https://www.instagram.com/stories/radioalphafm/4057276033136107734",
+    "media_type": "VIDEO",
+    "views": 1351,
+    "reach": 1176,
+    "replies": 0,
+    "navigation": 1121,
+    "interactions": 0,
+    "shares": 0
   }
 }
