@@ -1603,7 +1603,7 @@
     "date": "2026-12-01",
     "followers": 1046537,
     "reach": 1844262,
-    "views": 3368482,
+    "views": 3368483,
     "reelViews": null,
     "reels": 19,
     "posts": 43,
@@ -1643,7 +1643,7 @@
       "quando": "2026-12-05T13:09:57.854Z"
     },
     "reach": 4211024,
-    "views": 6643653,
+    "views": 6643654,
     "reelViews": 5991101,
     "reels": 29,
     "posts": 50,
@@ -1735,7 +1735,7 @@
       "quando": "2026-12-12T00:45:08.501Z"
     },
     "reach": 2567224,
-    "views": 4886452,
+    "views": 4886455,
     "reelViews": 4771912,
     "reels": 25,
     "posts": 40,
@@ -1858,7 +1858,7 @@
       "quando": "2026-12-19T15:58:58.334Z"
     },
     "reach": 1306022,
-    "views": 2460058,
+    "views": 2460059,
     "reelViews": 1441165,
     "reels": 14,
     "posts": 34,
@@ -1890,7 +1890,7 @@
       "quando": "2026-12-21T20:22:37.359Z"
     },
     "reach": 1721454,
-    "views": 3012295,
+    "views": 3012296,
     "reelViews": 269458,
     "reels": 8,
     "posts": 14,
@@ -1918,7 +1918,7 @@
       "quando": "2026-12-23T18:02:01.027Z"
     },
     "reach": 668205,
-    "views": 1392194,
+    "views": 1392195,
     "reelViews": 191061,
     "reels": 11,
     "posts": 26,
@@ -1931,7 +1931,7 @@
     "followers": 1075018,
     "followersRef": null,
     "reach": 823914,
-    "views": 1688010,
+    "views": 1688013,
     "reelViews": 382333,
     "reels": 9,
     "posts": 23,
@@ -1946,7 +1946,7 @@
       "quando": "2026-12-25T17:53:04.121Z"
     },
     "reach": 950197,
-    "views": 1787371,
+    "views": 1787379,
     "reelViews": 414520,
     "reels": 7,
     "posts": 11,
@@ -1958,16 +1958,16 @@
     "date": "2026-12-25",
     "followers": 1076446,
     "followersRef": {
-      "valor": 1076575,
-      "quando": "2026-12-26T10:53:46.462Z"
+      "valor": 1076665,
+      "quando": "2026-12-26T14:24:19.461Z"
     },
-    "reach": 1216191,
-    "views": 2218617,
-    "reelViews": 464394,
+    "reach": 1217020,
+    "views": 2219148,
+    "reelViews": 546416,
     "reels": 12,
     "posts": 15,
     "interactions": 104242,
-    "engagementRate": 8.57118659815769,
+    "engagementRate": 8.565348145470082,
     "followersEstimado": true
   }
 ]
