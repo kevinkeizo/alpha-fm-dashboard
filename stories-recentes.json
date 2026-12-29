@@ -356,11 +356,25 @@
     "timestamp": "2026-12-29T14:15:23+0000",
     "permalink": "https://www.instagram.com/stories/radioalphafm/4062885575129605095",
     "media_type": "VIDEO",
-    "views": 913,
-    "reach": 776,
+    "views": 1744,
+    "reach": 1499,
     "replies": 0,
-    "navigation": 793,
-    "interactions": 0,
-    "shares": 0
+    "navigation": 1512,
+    "interactions": 27,
+    "shares": 1
+  },
+  "18144376303647847": {
+    "id": "18144376303647847",
+    "date": "2026-12-29",
+    "hora": "17:10",
+    "timestamp": "2026-12-29T20:10:37+0000",
+    "permalink": "https://www.instagram.com/stories/radioalphafm/4063064372462268730",
+    "media_type": "VIDEO",
+    "views": 787,
+    "reach": 660,
+    "replies": 0,
+    "navigation": 684,
+    "interactions": 18,
+    "shares": 1
   }
 }
