@@ -1675,7 +1675,7 @@
       "quando": "2026-12-07T14:58:29.403Z"
     },
     "reach": 3087200,
-    "views": 5658163,
+    "views": 5658165,
     "reelViews": 1980223,
     "reels": 41,
     "posts": 49,
@@ -1890,7 +1890,7 @@
       "quando": "2026-12-21T20:22:37.359Z"
     },
     "reach": 1721454,
-    "views": 3012308,
+    "views": 3012309,
     "reelViews": 269458,
     "reels": 8,
     "posts": 14,
@@ -1962,7 +1962,7 @@
       "quando": "2026-12-26T16:55:38.146Z"
     },
     "reach": 1217020,
-    "views": 2219535,
+    "views": 2219537,
     "reelViews": 603389,
     "reels": 12,
     "posts": 15,
@@ -1994,7 +1994,7 @@
       "quando": "2026-12-28T21:37:20.693Z"
     },
     "reach": 1418144,
-    "views": 2596825,
+    "views": 2596833,
     "reelViews": 1533784,
     "reels": 4,
     "posts": 8,
@@ -2010,7 +2010,7 @@
       "quando": "2026-12-29T18:59:12.295Z"
     },
     "reach": 1085024,
-    "views": 2163144,
+    "views": 2163153,
     "reelViews": 475860,
     "reels": 18,
     "posts": 35,
@@ -2022,16 +2022,16 @@
     "date": "2026-12-29",
     "followers": 1078089,
     "followersRef": {
-      "valor": 1078259,
-      "quando": "2026-12-30T15:29:09.442Z"
+      "valor": 1078283,
+      "quando": "2026-12-30T18:37:23.434Z"
     },
     "reach": 787232,
-    "views": 1607296,
-    "reelViews": 224514,
+    "views": 1607387,
+    "reelViews": 233683,
     "reels": 10,
     "posts": 29,
-    "interactions": 73176,
-    "engagementRate": 9.295353847404577,
+    "interactions": 73177,
+    "engagementRate": 9.29548087476119,
     "followersEstimado": true
   }
 ]
